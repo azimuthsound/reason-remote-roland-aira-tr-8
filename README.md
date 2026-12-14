@@ -33,6 +33,10 @@ The Master Keyboard scope maps the TR-8's notes to whichever device has keyboard
 
 On macOS the Remote folder is `~/Library/Application Support/Propellerhead Software/Remote/`; on Windows it's `%APPDATA%\Propellerhead Software\Remote\`.
 
+## Discussion
+
+ReasonTalk thread: https://forum.reasontalk.com/viewtopic.php?t=7502173
+
 ## Licence
 
 MIT — see `LICENSE`.
